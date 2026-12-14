@@ -15,7 +15,7 @@ navigate → https://www.vinted.fr/my_orders      # authentifie le contexte (coo
 
 | Besoin | Endpoint |
 |---|---|
-| Liste des achats | `/api/v2/my_orders?type=purchase&page=1&per_page=30` |
+| Liste des achats | `/api/v2/my_orders` répond 404 depuis décembre 2026 (et la page `/my_orders/purchased` aussi) : partir de `/api/v2/inbox?page=N&per_page=40` (les conversations d'achat ont un `item_count`), puis `/api/v2/conversations/<id>` (`transaction.id`) et `/api/v2/transactions/<id>`, qui répondent toujours |
 | **Détail réel d'une commande** (articles + prix unitaires + vendeur) | `/api/v2/transactions/<transaction_id>` |
 | Une annonce | `/api/v2/items/<item_id>` |
 | Recherche | `/api/v2/catalog/items?search_text=...&per_page=20&order=newest_first` |
