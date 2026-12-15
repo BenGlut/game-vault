@@ -373,7 +373,7 @@
 - **Skill vinted-sync : nouvelle API de messagerie** (15/12). `/api/v2/inbox` répond 404
   à son tour ; la liste des achats passe par `https://api.vinted.fr/messaging/main/inbox`
   puis `…/messaging/main/conversations/<uuid>` (→ `transaction_id`). Le port n'apparaît
-  plus dans `/api/v2/transactions/<id>` (`total_amount_without_tax` = offre + protection).
+  plus dans `/api/v2/transactions/<id>` (`total_amount_without_tax` = offre + protection) : le total port compris se lit sur la page `/my_orders`.
   Fichier : `.agents/skills/vinted-sync/SKILL.md`.
 - **Refonte complète de l'interface, niveau application grand public, en thème clair
   ET sombre** (demande de benglut, 12/10). Design system unique : jetons de couleur des
